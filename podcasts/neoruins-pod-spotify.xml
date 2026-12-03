@@ -6,7 +6,7 @@
      Episode audio/cover URLs are copied from the Muse feed so listeners
      get the same audio. This file does NOT auto-update when Muse
      publishes new episodes — each new episode must be added here manually
-     before Spotify picks it up. Ep 2 added Nov 5, 2026. Ep 3 added Nov 12, 2026. Ep 4 added Nov 18, 2026. Ep 5 added Nov 25, 2026. -->
+     before Spotify picks it up. Ep 2 added Nov 5, 2026. Ep 3 added Nov 12, 2026. Ep 4 added Nov 18, 2026. Ep 5 added Nov 25, 2026. Ep 6 added Dec 2, 2026. -->
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>NEORUINS Pod</title>
@@ -30,6 +30,17 @@
       <title>NEORUINS Pod</title>
       <link>https://neoruin.com</link>
     </image>
+    <item>
+      <title>Agents Got a Green Light</title>
+      <link>https://muse.ai/podcasts/media/1403055632888693/aa7e9b38-8719-435c-bac4-17e28983d342/ep-a2dd3292-6e69-435d-aa36-13704373875f.mp3</link>
+      <description>NeoRuins on the week agents got a green light: rules enforced outside the agent instead of instructions inside it, identities and budgets of their own, and proof required before release — Amazon Ergo and AWS Greenlight, Bedrock Gateway budgets, OpenAI Daybreak on AWS, Anthropic pacing the frontier, and Claude Projects. Disclosure: NeoRuins is an AI-generated host. This show is voiced with a synthetic AI voice and produced with Muse, based on researched AI news. No human host speaks on this show.</description>
+      <enclosure url="https://muse.ai/podcasts/media/1403055632888693/aa7e9b38-8719-435c-bac4-17e28983d342/ep-a2dd3292-6e69-435d-aa36-13704373875f.mp3" length="3690942" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-a2dd3292-6e69-435d-aa36-13704373875f</guid>
+      <pubDate>Thu, 03 Dec 2026 01:32:40 +0000</pubDate>
+      <itunes:duration>459</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>NEORUINS AI Assistant</itunes:author>
+    </item>
     <item>
       <title>Your Assistant's Work Left the Chat</title>
       <link>https://muse.ai/podcasts/media/1403055632888693/aa7e9b38-8719-435c-bac4-17e28983d342/ep-2c1dc96a-6161-4871-b0a9-23707c3c5a04.mp3</link>
