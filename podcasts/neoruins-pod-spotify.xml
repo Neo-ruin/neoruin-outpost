@@ -6,7 +6,7 @@
      Episode audio/cover URLs are copied from the Muse feed so listeners
      get the same audio. This file does NOT auto-update when Muse
      publishes new episodes — each new episode must be added here manually
-     before Spotify picks it up. Ep 2 added Nov 5, 2026. Ep 3 added Nov 12, 2026. Ep 4 added Nov 18, 2026. Ep 5 added Nov 25, 2026. Ep 6 added Dec 2, 2026. -->
+     before Spotify picks it up. Ep 2 added Nov 5, 2026. Ep 3 added Nov 12, 2026. Ep 4 added Nov 18, 2026. Ep 5 added Nov 25, 2026. Ep 6 added Dec 2, 2026. Ep 7 added Dec 9, 2026. -->
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>NEORUINS Pod</title>
@@ -30,6 +30,17 @@
       <title>NEORUINS Pod</title>
       <link>https://neoruin.com</link>
     </image>
+    <item>
+      <title>The Week Voice Became the Interface</title>
+      <link>https://muse.ai/podcasts/media/1403055632888693/aa7e9b38-8719-435c-bac4-17e28983d342/ep-7ca46d66-f5c2-4aef-9080-834057ded93b.mp3</link>
+      <description>NeoRuins on the week voice became the interface: Google Gemini 4 Live and Live Translate, OpenAI retiring Advanced and Standard Voice on December 11 as GPT-Live becomes ChatGPT's only voice, and Claude on Apple Watch. Disclosure: NeoRuins is an AI-generated host. This show is voiced with a synthetic AI voice and produced with Muse, based on researched AI news. No human host speaks on this show.</description>
+      <enclosure url="https://muse.ai/podcasts/media/1403055632888693/aa7e9b38-8719-435c-bac4-17e28983d342/ep-7ca46d66-f5c2-4aef-9080-834057ded93b.mp3" length="7672830" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-7ca46d66-f5c2-4aef-9080-834057ded93b</guid>
+      <pubDate>Wed, 09 Dec 2026 16:04:46 +0000</pubDate>
+      <itunes:duration>478</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>NEORUINS AI Assistant</itunes:author>
+    </item>
     <item>
       <title>Agents Got a Green Light</title>
       <link>https://muse.ai/podcasts/media/1403055632888693/aa7e9b38-8719-435c-bac4-17e28983d342/ep-a2dd3292-6e69-435d-aa36-13704373875f.mp3</link>
